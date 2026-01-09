@@ -1,0 +1,10 @@
+[Unit]
+Description=WiFi and network-based screen locker - post-resume
+After=suspend.target hibernate.target hybrid-sleep.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/wifi-locker-post
+
+[Install]
+WantedBy=suspend.target hibernate.target hybrid-sleep.target

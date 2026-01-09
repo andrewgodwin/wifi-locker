@@ -1,0 +1,6 @@
+[Unit]
+Description=WiFi and network-based screen locker - pre-sleep
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/wifi-locker-pre
